@@ -4,7 +4,7 @@ export libscsmkl
 using MKL_jll
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("SCS_MKL")
-JLLWrappers.@declare_library_product(libscsmkl, "libscsmkl.so.3.3")
+JLLWrappers.@declare_library_product(libscsmkl, "libscsmkl.so.3.4")
 function __init__()
     JLLWrappers.@generate_init_header(MKL_jll, CompilerSupportLibraries_jll)
     JLLWrappers.@init_library_product(

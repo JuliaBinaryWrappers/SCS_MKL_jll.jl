@@ -1,9 +1,9 @@
 [[SCS_MKL]]
 arch = "x86_64"
-git-tree-sha1 = "e438e6bebee70faf5c2dd375794d7c9ff58db1b2"
+git-tree-sha1 = "298e237ae76694ece2a9b4d4985dc9701382cd26"
 libc = "glibc"
 os = "linux"
 
     [[SCS_MKL.download]]
-    sha256 = "f5422070f0e66497164f0133feed772e4e33ddb4daf3645668c7b5b0694dcd2b"
-    url = "https://github.com/JuliaBinaryWrappers/SCS_MKL_jll.jl/releases/download/SCS_MKL-v300.300.100+0/SCS_MKL.v300.300.100.x86_64-linux-gnu.tar.gz"
+    sha256 = "1d8997e3576c9fe8c2fa8dabd6ec8b0720b213d5d0200ca5d22a11a3af40e3a5"
+    url = "https://github.com/JuliaBinaryWrappers/SCS_MKL_jll.jl/releases/download/SCS_MKL-v300.400.0+0/SCS_MKL.v300.400.0.x86_64-linux-gnu.tar.gz"
